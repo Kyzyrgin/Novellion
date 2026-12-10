@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.gif" width="100%" alt="NOVELLION written in glowing symbols. Three claw marks tear it apart, then the symbols fly back and rebuild it. Tear it down. Build it up."></p>
 
-<img src="assets/lion.png" align="right" width="240" alt="A lion looking up, drawn in glowing symbols.">
-
 # Novellion
+
+<img src="assets/lion.png" align="right" width="240" alt="A lion looking up, drawn in glowing symbols.">
 
 **Tear it down. Build it up.**
 
