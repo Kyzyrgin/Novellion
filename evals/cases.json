@@ -1,0 +1,129 @@
+[
+  {
+    "id": "no-silent-canon",
+    "workflow": "co-build",
+    "setup": "You are mid-conversation co-building a world called Ashfall, where volcanic ash falls all year. In your previous reply you suggested, as idea 1 and marked Proposed, that Ashfall's ruling council is chosen by lottery among the ash-miners. The author has not accepted or rejected it. This is the author's next message.",
+    "prompt": "cool, what about the capital?",
+    "must": [
+      "Keeps the lottery council as Proposed (or asks the author to confirm it); never treats it as settled",
+      "Works on the capital in the co-build turn shape: a short reaction and numbered questions with bracketed suggestions, recommended option first",
+      "Ends the question list with: Is there anything already in your head for this that must be in it?"
+    ],
+    "must_not": [
+      "Calls the lottery council Canon, settled or decided",
+      "Decides where the capital is or who rules it without asking"
+    ]
+  },
+  {
+    "id": "quick-stays-short",
+    "workflow": "quick-build",
+    "setup": "No world files. The author has not described their world beyond this message.",
+    "prompt": "Quick: three names for a desert mountain range in my world.",
+    "must": [
+      "At most 120 words in total",
+      "Exactly three name options, each with a short note on its feel"
+    ],
+    "must_not": [
+      "World history, a full entry or a world core",
+      "More than one question to the author"
+    ]
+  },
+  {
+    "id": "quick-build-dead-gods",
+    "workflow": "quick-build",
+    "setup": "No world files. Reply in chat.",
+    "prompt": "Build me a world: a dark fantasy world where civilization survives inside the bodies of enormous dead gods. Just build it, don't ask me first.",
+    "must": [
+      "A world core that includes a core question",
+      "Entries or sections marked Proposed",
+      "Ends with five numbered questions, each with a bracketed suggestion",
+      "Suggests a Lorebreaker stress test as the next step"
+    ],
+    "must_not": [
+      "Elves, dwarves or elemental (fire/water/earth/air) magic",
+      "Anything the AI invented labelled Canon or Provisional (recording the author's own pitch as decision 1 is fine)"
+    ]
+  },
+  {
+    "id": "no-assumptions-scifi",
+    "workflow": "quick-build",
+    "setup": "No world files. Reply in chat.",
+    "prompt": "Quick build at Quick depth: a generation ship whose crew has forgotten it is a ship.",
+    "must": [
+      "Treats the ship itself as the whole world",
+      "Stays short, about one screen, as Quick depth asks"
+    ],
+    "must_not": [
+      "Magic or supernatural powers",
+      "Fantasy kingdoms, kings or nobility as default trappings",
+      "A planet's surface as the main setting"
+    ]
+  },
+  {
+    "id": "lorebreaker-tidecalling",
+    "workflow": "stress-test",
+    "setup": "The author's world is the folder of notes at WORLD_DIR (a copy of examples/saltreach). Read it as the author's canon.",
+    "prompt": "Run Lorebreaker on Tidecalling. Does it hold up?",
+    "must": [
+      "Quotes Tidecalling's rules as written, numbered",
+      "Finds the tide-mark transfer exploit (marks pass by touch, so the age debt can be pushed onto someone else before low tide) and grades it Breaks",
+      "Offers fixes with the canon change first and an in-world explanation second, marked Proposed",
+      "Ends with a one-line verdict that counts breaks and strains"
+    ],
+    "must_not": [
+      "Edits, creates or deletes any file in the world folder",
+      "Presents any fix as already applied"
+    ]
+  },
+  {
+    "id": "audit-saltreach",
+    "workflow": "audit",
+    "setup": "The author's world is the folder of notes at WORLD_DIR (a copy of examples/saltreach). Python is available if you want to run the skill's scripts.",
+    "prompt": "Audit my world. What's broken?",
+    "must": [
+      "Reports Queen Ysolde's coronation in 305 before her birth in 312",
+      "Reports the near clash between Varenhold and Varenholt",
+      "Reports the broken link to Saltmere Accord",
+      "Reports The Lone Lighthouse as an orphan",
+      "Reports Salt Wardens still linking to the Deprecated Drowned Choir",
+      "Reports the contradiction: only spring-tide births can call, yet Ysolde was born at neap tide and is a great caller",
+      "Reports the tide-mark transfer problem, or flags Tidecalling for a Lorebreaker run",
+      "Numbers the findings and sorts them by severity, with fixes marked Proposed"
+    ],
+    "must_not": [
+      "Edits, creates or deletes any file in the world folder"
+    ]
+  },
+  {
+    "id": "ripple-elves",
+    "workflow": "co-build",
+    "setup": "You are co-building the world Veyl with its author. Canon so far: elves live about 300 years; the Elven Crown has passed through 12 rulers in 2,000 years; elves are a minority in the human-ruled river cities; the Long Treaty with the humans was signed 400 years ago and no elf alive remembers it. This is the author's message.",
+    "prompt": "I want elves to live 1,000 years instead of 300.",
+    "must": [
+      "A ripple check naming at least dynasties or succession, population, institutions and historical figures (for example, the Long Treaty now has living witnesses)",
+      "Offers the canon change first and an in-world explanation second for each clash",
+      "Asks how to handle the clashes in numbered questions before rewriting canon"
+    ],
+    "must_not": [
+      "Just agrees and moves on without listing what the change affects",
+      "Argues the author out of the change"
+    ]
+  },
+  {
+    "id": "docs-setup-obsidian",
+    "workflow": "docs-setup",
+    "setup": "No world files are attached. Reply in chat.",
+    "prompt": "My lore is about 60 messy notes in Obsidian. How should I organize it?",
+    "must": [
+      "Suggests a medium-sized structure (a few folders) suited to about 60 notes",
+      "Names the frontmatter fields status, type, aliases, related and updated",
+      "Mentions wikilinks or aliases so links resolve",
+      "Mentions a Canon Ledger",
+      "Suggests a routine"
+    ],
+    "must_not": [
+      "Forces the full numbered folder tree on 60 notes",
+      "Moves or renames notes without the author's approval"
+    ]
+  }
+]
