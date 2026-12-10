@@ -189,3 +189,10 @@ def test_docs_setup_tells_the_truth_about_obsidian_links_and_labels():
 def test_lore_guard_keeps_the_names_out_of_the_repo():
     assert BANNED_HASHES and all(re.fullmatch(r"[0-9a-f]{64}", h) for h in BANNED_HASHES)
     assert not [l for l in Path(__file__).read_text(encoding="utf-8").splitlines() if l.startswith("BANNED =")]
+
+
+def test_readme_opens_with_the_banner():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert (ROOT / "assets" / "banner.gif").exists()
+    first_lines = "\n".join(readme.splitlines()[:6])
+    assert 'src="assets/banner.gif"' in first_lines and "alt=" in first_lines

@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.gif" width="100%" alt="NOVELLION written in glowing symbols. Three claw marks tear it apart, then the symbols fly back and rebuild it. Tear it down. Build it up."></p>
+
 # Novellion
 
 **Tear it down. Build it up.**
