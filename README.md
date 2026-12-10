@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.gif" width="100%" alt="NOVELLION written in glowing symbols. Three claw marks tear it apart, then the symbols fly back and rebuild it. Tear it down. Build it up."></p>
 
+<img src="assets/lion.png" align="right" width="240" alt="A lion looking up, drawn in glowing symbols.">
+
 # Novellion
 
 **Tear it down. Build it up.**
@@ -122,3 +124,5 @@ Issues and pull requests are welcome, especially new stress-test angles, modules
 ## License
 
 [MIT](LICENSE) © 2026 Lamar Henry (Kyzyrgin)
+
+The lion is symbol art made from a photo by Vineeth Vinod on [Unsplash](https://unsplash.com/photos/5heNPFNzHR8). The title font is Cinzel Decorative (SIL Open Font License). See [art/](art/README.md).

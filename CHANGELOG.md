@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- New look: a red banner in a book-cover font, a lion mascot made of symbols, and a matching link-preview image. The scripts that draw them are in [art/](art/).
+
 ## 1.0.0
 
 The first release.
